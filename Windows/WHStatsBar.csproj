@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>WHStatsBar</RootNamespace>
+    <AssemblyName>WHStatsBar</AssemblyName>
+    <Version>1.0.0</Version>
+    <Authors>WHStats</Authors>
+    <Product>WHStats Bar</Product>
+    <Description>Windows taskbar stats for WHStats</Description>
+    <RepositoryUrl>https://github.com/emmertarmin/whstats-bar</RepositoryUrl>
+  </PropertyGroup>
+
+</Project>

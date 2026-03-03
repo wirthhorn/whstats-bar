@@ -1,0 +1,14 @@
+## Build results
+bin/
+obj/
+dist/
+
+## IDE
+.vs/
+.vscode/
+*.user
+*.sln.iml
+
+## Other
+.DS_Store
+Thumbs.db
